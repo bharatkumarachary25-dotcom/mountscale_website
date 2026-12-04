@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MountScale — Scaling Without Limits</title>
+<link rel="icon" type="image/png" href="mountscale-mark.png" />
+<meta name="description" content="MountScale unifies AI, SAS, automation, customer engagement, dealership management, sales pipelines, inventory tracking, and service operations into one intelligent platform." />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="loader.css">
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="industry-detail.css">
+<link rel="stylesheet" href="blog.css">
+</head>
+<body>
+<div id="loader">
+  <div class="loader-card">
+    <div class="loader-mark">
+      <div class="loader-mark-depth"><img src="mountscale-mark.png" alt=""></div>
+      <img class="loader-mark-base" src="mountscale-mark.png" alt="">
+      <div class="loader-mark-fill"><img src="mountscale-mark.png" alt=""></div>
+    </div>
+  </div>
+</div>
+
+<header class="nav" id="navbar">
+  <a href="index.html" class="nav-logo"><img src="mountscale-logo.png" alt="MountScale"/></a>
+  <nav class="nav-center" id="navCenter">
+    <a href="index.html#home">Home</a>
+    <a href="products.html">Products</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="blog.html">Blog</a>
+    <a href="career.html">Career</a>
+    <a href="about.html">About Us</a>
+  </nav>
+  <div class="nav-right">
+    <a href="get-started.html" class="nav-cta">Book a demo
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navCenter">
+      <span></span>
+    </button>
+  </div>
+</header>
+<div class="nav-scrim" id="navScrim"></div>
+
+<section class="hero" id="home">
+
+  <img class="hero-bg-image" src="hero-bg.jpg" alt="" aria-hidden="true">
+  <div class="hero-video-overlay" aria-hidden="true"></div>
+
+  <div class="hero-inner">
+    <h1 class="hero-headline reveal">Building the Future of Business <span class="grad">Without Limits</span></h1>
+
+    <p class="hero-sub reveal">Business challenges evolve. From today's complexities to tomorrow's opportunities, MountScale builds solutions that help businesses move forward with confidence.</p>
+
+    <div class="hero-quotes reveal" id="quotes">
+      <span class="active">Automation that drives every customer journey.</span>
+      <span>Built for dealerships that refuse to slow down.</span>
+      <span>AI-powered SAS designed for automotive excellence.</span>
+      <span>Every lead matters. Every follow-up is automated.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= What is MountScale ================= -->
+<section id="what-is">
+  <div class="section-inner">
+    <div class="what-text">
+      <p class="what-lead">MountScale is a technology-driven company focused on helping businesses grow smarter, operate efficiently, and scale without limits.</p>
+      <p>We build practical digital solutions that address real business challenges, combining technology, automation, and business understanding to simplify complex processes and improve productivity. Our goal is to empower startups and growing businesses with accessible, innovative solutions that help them spend less time on repetitive work and more time creating meaningful growth.</p>
+
+      <div class="what-philosophy">
+        <span>Our philosophy</span>
+        <strong>Scaling without Limits.</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Founder Review ================= -->
+<section id="founder-review">
+  <div class="section-inner">
+    <figure class="review-card reveal">
+      <span class="review-mark" aria-hidden="true">“</span>
+      <blockquote>
+  MountScale was founded on a simple belief: every business deserves the opportunity to grow without limits. Our vision is to make growth more achievable by helping businesses work smarter, overcome challenges, and focus on what matters most.
+  <span class="review-tagline">Scaling without Limits.</span>
+</blockquote>
+      <figcaption>
+        <span class="review-name">Priti Pratikshya</span>
+        <span class="review-role">CPO &amp; Co-founder</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= Industries We Serve ================= -->
+<section id="industries">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>Industries<span class="grad"> We Serve</span></h2>
+      <p>Every industry has different customer needs. MountScale helps businesses create more consistent communication and smoother customer journeys with tools designed to support sales and post-sales workflows.</p>
+    </div>
+
+    <!-- Cards -->
+    <div class="ind-grid">
+
+      <div class="ind-card" data-ind="fin" role="button" tabindex="0">
+        <span class="ind-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="13" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M2 13h20"/></svg></span>
+        <h3>Financial Services</h3>
+        <p>Keep customer communication moving with timely responses, organized follow-ups, and support throughout the service journey.</p>
+        <span class="ind-more">View details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </div>
+
+      <div class="ind-card" data-ind="mkt" role="button" tabindex="0">
+        <span class="ind-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z"/><path d="M15 8a4 4 0 0 1 0 8"/></svg></span>
+        <h3>Digital Marketing Agencies</h3>
+        <p>Help teams stay on top of prospect inquiries, campaign conversations, and follow-ups with a more organized customer communication process.</p>
+        <span class="ind-more">View details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </div>
+
+      <div class="ind-card" data-ind="log" role="button" tabindex="0">
+        <span class="ind-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="8" width="14" height="10" rx="1"/><path d="M15 11h3l4 4v3h-7z"/><circle cx="6" cy="20" r="1.8"/><circle cx="18" cy="20" r="1.8"/></svg></span>
+        <h3>Logistics &amp; Supply Chain</h3>
+        <p>Keep customers informed with timely communication around service requests, delivery updates, and routine questions.</p>
+        <span class="ind-more">View details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </div>
+
+      <div class="ind-card" data-ind="it" role="button" tabindex="0">
+        <span class="ind-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m8 6-6 6 6 6"/><path d="m16 6 6 6-6 6"/></svg></span>
+        <h3>IT &amp; Software</h3>
+        <p>Support prospective and existing customers with responsive communication, from product inquiries and sales conversations to post-sales support.</p>
+        <span class="ind-more">View details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </div>
+
+      <div class="ind-card" data-ind="con" role="button" tabindex="0">
+        <span class="ind-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/><path d="M16 3.13a4 4 0 0 1 0 7.75M22 21v-2a4 4 0 0 0-3-3.87"/></svg></span>
+        <h3>Business Consulting</h3>
+        <p>Make it easier to manage client inquiries, follow up with prospects, and maintain strong communication throughout each engagement.</p>
+        <span class="ind-more">View details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Full-screen details -->
+  <div class="ind-modal" id="indModal" aria-hidden="true">
+    <div class="ind-detail" id="indDetail" role="dialog" aria-modal="true">
+      <button class="ind-close" type="button" aria-label="Close" data-close>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        Close
+      </button>
+
+      <div class="ind-detail-inner">
+
+        <!-- Financial Services -->
+        <article class="ind-panel" id="ind-fin">
+          <div class="ind-detail-head">
+            <span class="ind-pill">Financial Services</span>
+            <h3>Improving Customer Acquisition and Relationship Management</h3>
+          </div>
+          <div class="ind-cols">
+            <div class="ind-col ind-col-problem">
+              <h4><span class="ind-col-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg></span>Industry Challenges</h4>
+              <ul>
+                <li>Handling large volumes of customer enquiries for different financial products.</li>
+                <li>Tracking loan prospects, insurance enquiries and application follow-ups.</li>
+                <li>Missing potential conversions due to delayed customer communication.</li>
+                <li>Managing customer relationships, renewals and service-related queries.</li>
+              </ul>
+            </div>
+            <div class="ind-col ind-col-solve">
+              <h4><span class="ind-col-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg></span>How MountSAS Solves These Challenges</h4>
+              <ul>
+                <li>Centralizes customer enquiries, contact details and financial product opportunities.</li>
+                <li>Automates lead assignment, follow-up reminders and scheduled communication.</li>
+                <li>Tracks prospects, negotiations and conversion progress through the sales pipeline.</li>
+                <li>Uses AI Voice Agent to retrieve customer and sales information and simplify platform operations.</li>
+                <li>Supports customer onboarding, service queries, relationship management and renewal follow-ups.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="ind-conclusion">
+            <span>Conclusion</span>
+            <p>MountSAS helps financial service providers improve customer engagement, organize sales activities and maintain consistent relationships throughout the customer lifecycle.</p>
+          </div>
+        </article>
+
+        <!-- Digital Marketing Agencies -->
+        <article class="ind-panel" id="ind-mkt">
+          <div class="ind-detail-head">
+            <span class="ind-pill">Digital Marketing Agencies</span>
+            <h3>Managing More Clients Without Increasing Operational Complexity</h3>
+          </div>
+          <div class="ind-cols">
+            <div class="ind-col ind-col-problem">
+              <h4><span class="ind-col-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg></span>Industry Challenges</h4>
+              <ul>
+                <li>Handling enquiries from multiple marketing campaigns and channels.</li>
+                <li>Managing several client conversations, proposals and follow-ups simultaneously.</li>
+                <li>Losing potential clients due to inconsistent communication.</li>
+                <li>Difficulty tracking client requirements, renewals and long-term relationships.</li>
+              </ul>
+            </div>
+            <div class="ind-col ind-col-solve">
+              <h4><span class="ind-col-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg></span>How MountSAS Solves These Challenges</h4>
+              <ul>
+                <li>Centralizes incoming leads and organizes potential clients.</li>
+                <li>Automates lead distribution, follow-up reminders and meeting scheduling.</li>
+                <li>Tracks proposals, negotiations and deal closures in one place.</li>
+                <li>Uses AI Voice Agent to access client information and simplify daily sales activities.</li>
+                <li>Streamlines client onboarding, support queries, communication and renewal tracking.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="ind-conclusion">
+            <span>Conclusion</span>
+            <p>MountSAS empowers marketing agencies to manage their sales pipeline, improve client acquisition and maintain long-term client relationships while reducing repetitive administrative work.</p>
+          </div>
+        </article>
+
+        <!-- Logistics & Supply Chain -->
+        <article class="ind-panel" id="ind-log">
+          <div class="ind-detail-head">
+            <span class="ind-pill">Logistics &amp; Supply Chain</span>
+            <h3>Connecting Business Enquiries with Better Customer Management</h3>
+          </div>
+          <div class="ind-cols">
+            <div class="ind-col ind-col-problem">
+              <h4><span class="ind-col-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg></span>Industry Challenges</h4>
+              <ul>
+                <li>Managing enquiries from multiple business clients and supply chain partners.</li>
+                <li>Tracking transportation service requests, quotations and commercial negotiations.</li>
+                <li>Delayed follow-ups affecting business opportunities and client relationships.</li>
+                <li>Difficulty maintaining communication with recurring customers and business accounts.</li>
+              </ul>
+            </div>
+            <div class="ind-col ind-col-solve">
+              <h4><span class="ind-col-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg></span>How MountSAS Solves These Challenges</h4>
+              <ul>
+                <li>Organizes business enquiries, customer accounts and partner information.</li>
+                <li>Automates lead assignments, quotation follow-ups and meeting reminders.</li>
+                <li>Tracks commercial opportunities and deal progress through the sales pipeline.</li>
+                <li>Provides centralized customer information and sales performance visibility.</li>
+                <li>Simplifies post-sales communication, customer queries and recurring business relationship management.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="ind-conclusion">
+            <span>Conclusion</span>
+            <p>MountSAS helps logistics and supply chain businesses improve sales coordination, manage customer relationships and create a more organized approach to business growth.</p>
+          </div>
+        </article>
+
+        <!-- IT & Software -->
+        <article class="ind-panel" id="ind-it">
+          <div class="ind-detail-head">
+            <span class="ind-pill">IT &amp; Software Companies</span>
+            <h3>Simplifying the Complete B2B Sales Journey</h3>
+          </div>
+          <div class="ind-cols">
+            <div class="ind-col ind-col-problem">
+              <h4><span class="ind-col-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg></span>Industry Challenges</h4>
+              <ul>
+                <li>Managing multiple business enquiries and potential software clients.</li>
+                <li>Tracking product demonstrations, proposals and lengthy sales cycles.</li>
+                <li>Sales representatives spending excessive time updating CRM records.</li>
+                <li>Difficulty maintaining communication after deal closure and during client onboarding.</li>
+              </ul>
+            </div>
+            <div class="ind-col ind-col-solve">
+              <h4><span class="ind-col-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg></span>How MountSAS Solves These Challenges</h4>
+              <ul>
+                <li>Centralizes leads, accounts, contacts and sales opportunities.</li>
+                <li>Automates lead assignments, meeting reminders and follow-up communication.</li>
+                <li>Tracks product demos, quotations and deal progress through the sales pipeline.</li>
+                <li>Uses AI Voice Agent to simplify CRM operations and retrieve business information.</li>
+                <li>Supports client onboarding, query management, renewals and ongoing customer engagement.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="ind-conclusion">
+            <span>Conclusion</span>
+            <p>MountSAS helps IT and software companies reduce administrative workloads, improve sales productivity and manage the entire customer lifecycle from prospecting to post-sales support.</p>
+          </div>
+        </article>
+
+        <!-- Business Consulting -->
+        <article class="ind-panel" id="ind-con">
+          <div class="ind-detail-head">
+            <span class="ind-pill">Business Consulting</span>
+            <h3>Streamlining Client Acquisition and Engagement for Consulting Firms</h3>
+          </div>
+          <div class="ind-cols">
+            <div class="ind-col ind-col-problem">
+              <h4><span class="ind-col-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg></span>Industry Challenges</h4>
+              <ul>
+                <li>Managing enquiries from multiple businesses and potential clients.</li>
+                <li>Difficulty tracking client requirements, consultation meetings and proposals.</li>
+                <li>Long decision-making cycles and missed follow-ups with prospective clients.</li>
+                <li>Maintaining consistent communication and relationships with existing clients.</li>
+                <li>Managing repeat engagements, contract renewals and ongoing client support.</li>
+              </ul>
+            </div>
+            <div class="ind-col ind-col-solve">
+              <h4><span class="ind-col-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg></span>How MountSAS Solves These Challenges</h4>
+              <ul>
+                <li>Centralizes client enquiries, contact information and business opportunities.</li>
+                <li>Automates lead assignments, consultation scheduling and follow-up reminders.</li>
+                <li>Tracks proposals, negotiations and deal progress through a structured sales pipeline.</li>
+                <li>Uses the AI Voice Agent to retrieve client information, manage sales activities and simplify daily operations.</li>
+                <li>Streamlines client onboarding, query management, ongoing communication and renewal tracking.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="ind-conclusion">
+            <span>Conclusion</span>
+            <p>MountSAS helps business consulting firms simplify client acquisition, improve engagement, manage consulting opportunities and build lasting client relationships through one connected platform.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ================= /Industries We Serve ================= -->
+
+<!-- ================= Products ================= -->
+<section id="products">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <div class="section-eyebrow"></div>
+      <h2>Our Product</h2>
+    </div>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="pc-glow"></div>
+        <div class="pc-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg>
+        </div>
+        <h3>Sales Automation System</h3>
+        <p>Transform your sales process with our intelligent automation that gives your team more time to focus on customers rather than administration.</p>
+        <a href="products.html#automation-sas" class="pc-link">Explore
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Our Heroes ================= -->
+<section id="heroes">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>Three Pillars of <span class="grad">MountSas</span></h2>
+      <p>The products that power your growth, from the first conversation to the final deal.</p>
+    </div>
+
+    <div class="heroes-grid">
+
+      <div class="hero-card">
+        <div class="hc-glow"></div>
+        <span class="hc-num">01</span>
+        <div class="hc-icon">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4M8 22h8"/></svg>
+        </div>
+        <h3>AI Voice Agent</h3>
+        <p>Human-like voice conversations that helps sales person to navigate the entire tool and perform task on voice command.</p>
+        <a href="products.html#ai-voice" class="pc-link">Explore
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-card">
+        <div class="hc-glow"></div>
+        <span class="hc-num">02</span>
+        <div class="hc-icon">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+        </div>
+        <h3>Post Sales</h3>
+        <p>Customer care shouldn’t stop at purchase. MountSAS helps businesses stay in touch and support the customer after the sales with useful updates and ongoing communication.</p>
+        <a href="products.html#post-sales" class="pc-link">Explore
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-card">
+        <div class="hc-glow"></div>
+        <span class="hc-num">03</span>
+        <div class="hc-icon">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg>
+        </div>
+        <h3>Sales Process Automation</h3>
+        <p>Captures leads, automates follow-ups and runs your whole sales process till post - sales support so your team can focus on selling and client relations.</p>
+        <a href="products.html#automation-sas" class="pc-link">Explore
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+        </div>
+  </div>
+</section>
+
+<!-- ================= Customer Results ================= -->
+<section id="results">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>What Our Customers <span class="grad">Get</span></h2>
+      <p>Real, measurable outcomes from teams that run their sales on MountScale.</p>
+    </div>
+
+    <div class="results-grid">
+      <div class="result-card">
+        <div class="rc-value">3x</div>
+        <div class="rc-label">Faster Follow-ups</div>
+        <p>Every lead is contacted in minutes, not days.</p>
+      </div>
+      <div class="result-card">
+        <div class="rc-value">40%</div>
+        <div class="rc-label">More Conversions</div>
+        <p>Automated nurturing turns more leads into deals.</p>
+      </div>
+      <div class="result-card">
+        <div class="rc-value">10+ hrs</div>
+        <div class="rc-label">Saved Per Week</div>
+        <p>Per sales rep, freed from manual admin work.</p>
+      </div>
+      <div class="result-card">
+        <div class="rc-value">0</div>
+        <div class="rc-label">Missed Leads</div>
+        <p>Nothing slips through. Every lead is captured and tracked.</p>
+      </div>
+    </div>
+
+    <div class="results-strip">
+      <span><i></i>Full pipeline visibility</span>
+      <span><i></i>Happier customers</span>
+      <span><i></i>Faster deal closure</span>
+      <span><i></i>More revenue</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Engine ================= -->
+
+
+<!-- ================= Latest from the blog ================= -->
+<section id="blog-latest">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>Latest from the <span class="grad">Blog</span></h2>
+      <p>Ideas and playbooks to help your team sell smarter and grow faster.</p>
+    </div>
+    <div class="blog-grid" id="blogLatest"></div>
+    <div class="bl-latest-more">
+      <a href="blog.html" class="pc-link">View all articles
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section id="get-started">
+  <div class="cta-section reveal">
+    <div class="cta-glow"></div>
+    <div class="cta-glow2"></div>
+    <h2>Ready to Scale Without Limits?</h2>
+    <p>Let's Build What's Next - Together.</p>
+    <a href="get-started.html" class="btn-big">Book a Demo
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+</section>
+
+
+<footer id="about">
+  <div class="footer-watermark" aria-hidden="true"><img src="mountscale-logo.png" alt=""/></div>
+
+  <div class="footer-inner">
+    <div class="footer-social">
+      <h4>Find Us</h4>
+      <div class="social-row">
+        <a href="https://x.com/MountScale/" target="_blank" rel="noopener" aria-label="Twitter">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.77 7.74L23.2 22h-6.24l-4.89-6.39L6.48 22H3.36l7.24-8.28L2.94 2h6.4l4.42 5.84L18.9 2Zm-1.1 18h1.73L8.4 3.9H6.54L17.8 20Z"/></svg>
+        </a>
+        <a href="https://linkedin.com/company/mountscale" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://instagram.com/mountscale" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="index.html#home">Home</a>
+      <a href="products.html">Products</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="blog.html">Blog</a>
+      <a href="career.html">Career</a>
+      <a href="about.html">About Us</a>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+
+      <div class="contact-row">
+        <span class="contact-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </span>
+        <p>+91 63668 67237</p>
+      </div>
+
+      <div class="contact-row">
+        <span class="contact-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </span>
+        <p>contact@mountscale.in / sales@mountscale.in</p>
+      </div>
+
+      <div class="contact-row contact-row-address">
+        <span class="contact-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </span>
+        <p><span class="addr-label">Work Address</span>2nd floor, Orchid Oasis Tower, Plot no-1986, Patharagadia, Bhubaneswar, Odisha 751024</p>
+      </div>
+
+      <div class="contact-row contact-row-address">
+        <span class="contact-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9.5 12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V9.5z"/></svg>
+        </span>
+        <p><span class="addr-label">Registered Address</span>Plot - 695, Sikharchandi Nagar, Bhubaneswar, Odisha, 751024</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- <div class="footer-tagline-row">Scaling Without Limits</div> -->
+
+  <div class="footer-bottom">© 2026 MountScale. All rights reserved.</div>
+</footer>
+<!-- Deployment retry -->
+<script src="loader.js"></script>
+<script src="nav.js"></script>
+<script src="indeex.js"></script>
+   <script src="industry-detail.js"></script>
+<script src="blog-data.js"></script>
+<script src="blog.js"></script>
+</body>
+</html>

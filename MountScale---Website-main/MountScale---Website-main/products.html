@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Products — MountScale</title>
+<link rel="icon" type="image/png" href="mountscale-mark.png" />
+<meta name="description" content="MountSAS: Automation Sales System for dealership sales teams. Manage leads, pipelines, inventory and service — all from one intelligent dashboard." />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="loader.css">
+<link rel="stylesheet" href="products.css">
+<style>
+  /* Longer pain-point titles: slightly smaller so they don't wrap too much */
+  .pain-copy h3{font-size:clamp(1.35rem,2.2vw,1.75rem);}
+</style>
+</head>
+<body>
+<div id="loader">
+  <div class="loader-card">
+    <div class="loader-mark">
+      <div class="loader-mark-depth"><img src="mountscale-mark.png" alt=""></div>
+      <img class="loader-mark-base" src="mountscale-mark.png" alt="">
+      <div class="loader-mark-fill"><img src="mountscale-mark.png" alt=""></div>
+    </div>
+  </div>
+</div>
+
+<header class="nav" id="navbar">
+  <a href="index.html" class="nav-logo"><img src="mountscale-logo.png" alt="MountScale"/></a>
+  <nav class="nav-center" id="navCenter">
+    <a href="index.html#home">Home</a>
+    <a href="products.html" class="active">Products</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="blog.html">Blog</a>
+    <a href="career.html">Career</a>
+    <a href="about.html">About Us</a>
+  </nav>
+  <div class="nav-right">
+    <a href="get-started.html" class="nav-cta">Book a demo
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navCenter">
+      <span></span>
+    </button>
+  </div>
+</header>
+<div class="nav-scrim" id="navScrim"></div>
+
+<!-- ================= Products hero (split: copy + live platform mockup) ================= -->
+<section class="ph-hero" id="automation-sas">
+  <div class="ph-hero-glow"></div>
+  <div class="section-inner ph-hero-inner">
+
+    <div class="ph-copy">
+      <h1 class="ph-headline reveal">The all-in-one platform for <span class="grad">sales automation.</span></h1>
+      <p class="ph-sub reveal">MountSAS takes over the repetitive work behind your sales process — lead assignment, follow-ups, CRM updates, meetings and deal tracking — so your team spends its time talking to customers and closing deals.</p>
+      <div class="ph-ctas reveal">
+        <a href="get-started.html" class="btn-primary">Book a demo
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#automation-sas" class="btn-secondary">Explore the platform</a>
+      </div>
+      <ul class="ph-points reveal">
+        <li>Auto lead assignment</li>
+        <li>Smart follow-ups</li>
+        <li>Live pipeline</li>
+      </ul>
+    </div>
+
+    <!-- Right: platform mockup built in HTML/CSS (no image needed) -->
+    <div class="ph-visual reveal" aria-hidden="true">
+      <div class="ph-device">
+        <div class="ph-screen">
+          <div class="ph-bar"><i></i><i></i><i></i><span>MountSAS &mdash; Dashboard</span></div>
+          <div class="ph-app">
+            <div class="ph-side">
+              <b class="on"></b><b></b><b></b><b></b><b></b>
+            </div>
+            <div class="ph-main">
+              <div class="ph-kpis">
+                <div class="ph-kpi"><em>New leads</em><strong>1,248</strong><span class="up">+12%</span></div>
+                <div class="ph-kpi"><em>Follow-ups due</em><strong>36</strong><span>today</span></div>
+                <div class="ph-kpi"><em>Deals won</em><strong>84</strong><span class="up">+9%</span></div>
+              </div>
+              <div class="ph-chart">
+                <span style="--h:38%"></span><span style="--h:52%"></span><span style="--h:44%"></span><span style="--h:66%"></span><span style="--h:58%"></span><span style="--h:74%"></span><span style="--h:69%"></span><span style="--h:88%"></span><span style="--h:80%"></span><span style="--h:96%"></span>
+              </div>
+              <div class="ph-rows">
+                <div class="ph-row"><i class="ok"></i><span>Lead assigned to Priya</span><b>Auto</b></div>
+                <div class="ph-row"><i class="ok"></i><span>Follow-up email sent</span><b>Auto</b></div>
+                <div class="ph-row"><i class="warn"></i><span>Meeting booked &mdash; Tue 11:00</span><b>Synced</b></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="ph-base"></div>
+
+      <div class="ph-float ph-f1">
+        <span class="ph-f-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 8.97 5.7a1.94 1.94 0 0 0 2.06 0L22 7"/></svg></span>
+        <span><strong>Email sent</strong><em>to Rohan Mehta</em></span>
+      </div>
+      <div class="ph-float ph-f2">
+        <span class="ph-f-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
+        <span><strong>Meeting booked</strong><em>Tomorrow, 11:00 AM</em></span>
+      </div>
+      <div class="ph-float ph-f3">
+        <span class="ph-f-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="m17 11 2 2 4-4"/></svg></span>
+        <span><strong>Lead assigned</strong><em>Priya Sharma</em></span>
+      </div>
+      <div class="ph-float ph-f4">
+        <span class="ph-f-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span>
+        <span><strong>Reminder</strong><em>Call Ankit at 4 PM</em></span>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ================= /products hero ================= -->
+
+<!-- ================= Sales pain points (sticky list + illustrated panels) ================= -->
+<section class="pain-section" id="pain-points">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <h2>Why sales teams <span class="grad">struggle to scale</span></h2>
+      <p>The problem usually isn't effort. It's the busywork, missed follow-ups and broken handoffs that slow every rep down.</p>
+    </div>
+
+    <div class="pain-layout">
+
+      <!-- Left: sticky challenge list -->
+      <aside class="pain-nav">
+        <div class="pain-nav-title">The sales challenges you face</div>
+
+        <button type="button" class="pain-link is-active" data-target="pain-hygiene">
+          <span class="pain-link-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg></span>
+          <span class="pain-link-text"><strong>CRM hygiene eats selling time</strong><em>Reps update records instead of talking to prospects.</em></span>
+        </button>
+
+        <button type="button" class="pain-link" data-target="pain-cold">
+          <span class="pain-link-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span>
+          <span class="pain-link-text"><strong>Leads go cold</strong><em>Follow-ups slip when they depend on memory.</em></span>
+        </button>
+
+        <button type="button" class="pain-link" data-target="pain-journey">
+          <span class="pain-link-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span>
+          <span class="pain-link-text"><strong>Disconnected journey</strong><em>Sales and customer relationships break after the deal closes.</em></span>
+        </button>
+
+        <button type="button" class="pain-link" data-target="pain-voice">
+          <span class="pain-link-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4M8 22h8"/></svg></span>
+          <span class="pain-link-text"><strong>Manual navigation</strong><em>Simple tasks take several screens and repeated commands.</em></span>
+        </button>
+      </aside>
+
+      <!-- Right: illustrated panels -->
+      <div class="pain-panels">
+
+        <!-- 1. CRM hygiene -->
+        <article class="pain-panel" id="pain-hygiene">
+          <div class="pain-copy">
+            <span class="pain-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg></span>
+            <h3>Salespeople waste selling time on CRM hygiene</h3>
+            <p>Reps spend valuable hours updating lead statuses, logging activities, entering notes, and maintaining records instead of talking to prospects.</p>
+            <div class="pain-solve"><span>How MountSAS solves it</span>Automation and an AI voice agent save time on record maintenance and reduce manual work.</div>
+          </div>
+          <div class="pain-art art-hygiene" aria-hidden="true">
+            <div class="ah-mic">
+              <span class="ah-ring"></span><span class="ah-ring r2"></span>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4"/></svg>
+              <em>AI voice agent</em>
+            </div>
+            <div class="ah-record">
+              <div class="ah-head"><i>RM</i><span><strong>Rohan Mehta</strong><em>Lead record</em></span></div>
+              <div class="ah-field f1"><span>Status</span><b>Interested</b><u></u></div>
+              <div class="ah-field f2"><span>Call logged</span><b>4 min, today</b><u></u></div>
+              <div class="ah-field f3"><span>Notes</span><b>Wants pricing</b><u></u></div>
+              <div class="ah-field f4"><span>Next step</span><b>Demo, Tue</b><u></u></div>
+            </div>
+            <div class="art-tag good">2 hrs saved today</div>
+          </div>
+        </article>
+
+        <!-- 2. Leads go cold -->
+        <article class="pain-panel" id="pain-cold">
+          <div class="pain-copy">
+            <span class="pain-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span>
+            <h3>Interested leads go cold between follow-ups</h3>
+            <p>Sales opportunities get lost when follow-ups are forgotten, delayed, or dependent on an individual salesperson's memory.</p>
+            <div class="pain-solve"><span>How MountSAS solves it</span>Auto follow-ups and reminders help salespeople stay updated and on track.</div>
+          </div>
+          <div class="pain-art art-cold" aria-hidden="true">
+            <ol class="ac-timeline">
+              <li class="done"><i></i><span><strong>Enquiry received</strong><em>Day 1</em></span></li>
+              <li class="done"><i></i><span><strong>Auto follow-up sent</strong><em>Day 2 &middot; WhatsApp + email</em></span></li>
+              <li class="now"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/></svg></i><span><strong>Reminder: call Ankit</strong><em>Day 4 &middot; due now</em></span></li>
+              <li><i></i><span><strong>Demo booked</strong><em>Day 6</em></span></li>
+            </ol>
+            <div class="art-tag good">Follow-up sent automatically</div>
+          </div>
+        </article>
+
+        <!-- 3. Disconnected journey -->
+        <article class="pain-panel" id="pain-journey">
+          <div class="pain-copy">
+            <span class="pain-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span>
+            <h3>Sales activities and customer relationships get disconnected</h3>
+            <p>The sales journey often breaks after a deal closes, leaving onboarding, customer queries, renewals, and upselling scattered across different processes.</p>
+            <div class="pain-solve"><span>How MountSAS solves it</span>A connected journey from lead generation and deal closure to post-sales support and customer relationship management helps maintain relationships and creates upsell and cross-sell opportunities.</div>
+          </div>
+          <div class="pain-art art-journey" aria-hidden="true">
+            <div class="aj-ring"></div>
+            <div class="aj-orbit"><span></span></div>
+            <div class="aj-core">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+              <span>One customer</span>
+            </div>
+            <div class="aj-node n1">Lead</div>
+            <div class="aj-node n2">Deal won</div>
+            <div class="aj-node n3">Onboarding</div>
+            <div class="aj-node n4">Support</div>
+            <div class="aj-node n5 up">Upsell</div>
+          </div>
+        </article>
+
+        <!-- 4. Voice-first -->
+        <article class="pain-panel" id="pain-voice">
+          <div class="pain-copy">
+            <span class="pain-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4M8 22h8"/></svg></span>
+            <h3>Sales teams depend on manual navigation and repetitive commands</h3>
+            <p>Even when a CRM has the right data, salespeople must navigate screens, search records, and perform multiple steps to get simple tasks done.</p>
+            <div class="pain-solve"><span>How MountSAS solves it</span>A voice-first way to interact with the entire tool and perform supported actions using natural-language commands.</div>
+          </div>
+          <div class="pain-art art-voice" aria-hidden="true">
+            <div class="av-say">
+              <span class="av-wave"><b></b><b></b><b></b><b></b><b></b></span>
+              &ldquo;Show me today's hot leads&rdquo;
+            </div>
+            <div class="av-result">
+              <div class="av-row"><i></i><span>Priya Sharma</span><b>Hot</b></div>
+              <div class="av-row"><i></i><span>Rohan Mehta</span><b>Hot</b></div>
+              <div class="av-row"><i></i><span>Ankit Verma</span><b>Warm</b></div>
+            </div>
+            <div class="art-tag good">Done in 2 seconds</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ================= /Sales pain points ================= -->
+
+<!-- ================= Sales Automation Workflow (Node canvas) ================= -->
+<section id="workflow" class="msw-section">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <h2>Sales Automation <span class="grad">Workflow</span></h2>
+      <p>From first lead to lasting customer relationships, powered by intelligent automation.</p>
+    </div>
+
+    <div class="msw-canvas">
+      <div class="msw-flow" id="mswFlow">
+      <div class="msw-n">
+        <span class="cx cx-r"></span><span class="cx cx-l"></span><span class="cx cx-d"></span>
+        <div class="msw-card k-action">
+          <div class="msw-head">
+            <span class="msw-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/><path d="M19 8v6M22 11h-6"/></svg></span>
+            <span class="msw-num">01</span>
+          </div>
+          <div class="msw-body">
+            <h4>New Lead</h4>
+            <p>Capture leads from all channels.</p>
+          </div>
+        </div>
+      </div>
+      <div class="msw-n">
+        <span class="cx cx-r"></span><span class="cx cx-l"></span><span class="cx cx-d"></span>
+        <div class="msw-card k-won">
+          <div class="msw-head">
+            <span class="msw-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
+            <span class="msw-num">02</span>
+          </div>
+          <div class="msw-body">
+            <h4>Auto-Assign &amp; Engage</h4>
+            <p>Assign an owner and send an instant intro.</p>
+          </div>
+        </div>
+      </div>
+      <div class="msw-n">
+        <span class="cx cx-r"></span><span class="cx cx-l"></span><span class="cx cx-d"></span>
+        <div class="msw-card k-stage">
+          <div class="msw-head">
+            <span class="msw-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+            <span class="msw-num">03</span>
+          </div>
+          <div class="msw-body">
+            <h4>Follow-Up</h4>
+            <p>Automate reminders and outreach.</p>
+          </div>
+        </div>
+      </div>
+      <div class="msw-n">
+        <span class="cx cx-r"></span><span class="cx cx-l"></span><span class="cx cx-d"></span><span class="cx cx-j"><i class="j1"></i><i class="j2"></i><i class="j3"></i></span>
+        <div class="msw-card k-action">
+          <div class="msw-head">
+            <span class="msw-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="m9 10 2 2 4-4"/></svg></span>
+            <span class="msw-num">04</span>
+          </div>
+          <div class="msw-body">
+            <h4>Opportunity &amp; Demo</h4>
+            <p>Qualify the lead and schedule a demo.</p>
+          </div>
+        </div>
+      </div>
+      <div class="msw-n">
+        <span class="cx cx-r"></span><span class="cx cx-l"></span><span class="cx cx-d"></span>
+        <div class="msw-card k-trigger">
+          <div class="msw-head">
+            <span class="msw-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 12h6M9 15h6M12 15c2 0 3-1 3-3M10 15l3 4"/></svg></span>
+            <span class="msw-num">05</span>
+          </div>
+          <div class="msw-body">
+            <h4>Quote &amp; Close</h4>
+            <p>Share the quotation and track negotiation.</p>
+          </div>
+        </div>
+      </div>
+      <div class="msw-n">
+        <span class="cx cx-r"></span><span class="cx cx-l"></span><span class="cx cx-d"></span>
+        <div class="msw-card k-won">
+          <div class="msw-head">
+            <span class="msw-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M8 17v-4M13 17V9M18 17V5"/></svg></span>
+            <span class="msw-num">06</span>
+          </div>
+          <div class="msw-body">
+            <h4>Deal Won &amp; Revenue</h4>
+            <p>Record the win and update revenue.</p>
+          </div>
+        </div>
+      </div>
+      <div class="msw-n">
+        <div class="msw-card k-stage">
+          <div class="msw-head">
+            <span class="msw-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg></span>
+            <span class="msw-num">07</span>
+          </div>
+          <div class="msw-body">
+            <h4>Post-Sales &amp; Growth</h4>
+            <p>Onboard customers and manage support, renewals and upsells.</p>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ================= /Sales Automation Workflow ================= -->
+
+<!-- ================= Post Sales ================= -->
+<section id="post-sales" class="ps-section">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <div class="section-eyebrow">POST SALES</div>
+      <h2>The sale is just the <span class="grad">beginning</span></h2>
+      <p>Onboard, support and grow every customer from one place, so closed deals turn into long-term relationships.</p>
+    </div>
+
+    <div class="ps-grid">
+
+      <div class="ps-card">
+        <span class="ps-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>
+        <h3>Overview</h3>
+        <p>A single view of your post-sales health: customers, open tasks and what needs attention today.</p>
+      </div>
+
+      <div class="ps-card">
+        <span class="ps-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/><path d="M16 3.13a4 4 0 0 1 0 7.75M22 21v-2a4 4 0 0 0-3-3.87"/></svg></span>
+        <h3>Customers</h3>
+        <p>Every customer with their full history, deals, meetings and conversations on one timeline.</p>
+      </div>
+
+      <div class="ps-card">
+        <span class="ps-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></svg></span>
+        <h3>Expansion</h3>
+        <p>Spot upsell and cross-sell opportunities in your existing customers and act on them at the right time.</p>
+      </div>
+
+      <div class="ps-card">
+        <span class="ps-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="m9 14 2 2 4-4"/></svg></span>
+        <h3>Onboarding</h3>
+        <p>Track every new customer through onboarding so nobody gets stuck after signing.</p>
+      </div>
+
+      <div class="ps-card">
+        <span class="ps-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 14v-3a9 9 0 0 1 18 0v3"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></span>
+        <h3>Support</h3>
+        <p>Log, assign and resolve customer issues quickly, with nothing falling through the cracks.</p>
+      </div>
+
+      <div class="ps-card">
+        <span class="ps-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+        <h3>Communication</h3>
+        <p>Emails, messages and follow-ups with every customer, organised in one place.</p>
+      </div>
+
+    </div>
+
+    <div class="ps-shared">
+      <span class="ps-shared-label">Shared across Presales + Postsales</span>
+      <span class="ps-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>All Meetings</span>
+      <span class="ps-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg>All Quotations</span>
+    </div>
+  </div>
+</section>
+<!-- ================= /Post Sales ================= -->
+
+
+<!-- ================= See pricing ================= -->
+<section class="products-pricing-cta">
+  <div class="section-inner">
+    <a href="pricing.html" class="nav-cta">See pricing
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+</section>
+<!-- ================= /see pricing ================= -->
+
+<footer id="about">
+  <div class="footer-watermark" aria-hidden="true"><img src="mountscale-logo.png" alt=""/></div>
+
+  <div class="footer-inner">
+    <div class="footer-social">
+      <h4>Find Us</h4>
+      <div class="social-row">
+        <a href="https://x.com/MountScale/" target="_blank" rel="noopener" aria-label="Twitter">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.77 7.74L23.2 22h-6.24l-4.89-6.39L6.48 22H3.36l7.24-8.28L2.94 2h6.4l4.42 5.84L18.9 2Zm-1.1 18h1.73L8.4 3.9H6.54L17.8 20Z"/></svg>
+        </a>
+        <a href="https://linkedin.com/company/mountscale" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://instagram.com/mountscale" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="index.html#home">Home</a>
+      <a href="products.html">Products</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="blog.html">Blog</a>
+      <a href="career.html">Career</a>
+      <a href="about.html">About Us</a>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+
+      <div class="contact-row">
+        <span class="contact-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </span>
+        <p>+91 63668 67237</p>
+      </div>
+
+      <div class="contact-row">
+        <span class="contact-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </span>
+        <p>contact@mountscale.in / sales@mountscale.in</p>
+      </div>
+
+      <div class="contact-row contact-row-address">
+        <span class="contact-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </span>
+        <p><span class="addr-label">Work Address</span>2nd floor, Orchid Oasis Tower, Plot no-1986, Patharagadia, Bhubaneswar, Odisha 751024</p>
+      </div>
+
+      <div class="contact-row contact-row-address">
+        <span class="contact-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9.5 12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V9.5z"/></svg>
+        </span>
+        <p><span class="addr-label">Registered Address</span>Plot - 695, Sikharchandi Nagar, Bhubaneswar, Odisha, 751024</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- <div class="footer-tagline-row">Scaling Without Limits</div> -->
+
+  <div class="footer-bottom">© 2026 MountScale. All rights reserved.</div>
+</footer>
+
+<script src="loader.js"></script>
+<script src="nav.js"></script>
+<script>
+  // ---- Sales pain points: sticky list follows the panel in view ----
+  (() => {
+    const links = document.querySelectorAll('.pain-link');
+    const panels = document.querySelectorAll('.pain-panel');
+    if (!links.length || !panels.length) return;
+
+    const setActive = (id) => {
+      links.forEach((l) => {
+        const on = l.dataset.target === id;
+        l.classList.toggle('is-active', on);
+        l.setAttribute('aria-current', on ? 'true' : 'false');
+        // keep the active chip visible in the horizontal mobile bar
+        if (on && window.innerWidth <= 860) {
+          l.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+        }
+      });
+    };
+
+    links.forEach((link) => {
+      link.addEventListener('click', () => {
+        const target = document.getElementById(link.dataset.target);
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        setActive(link.dataset.target);
+      });
+    });
+
+    if ('IntersectionObserver' in window) {
+      const spy = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => { if (entry.isIntersecting) setActive(entry.target.id); });
+      }, { rootMargin: '-45% 0px -45% 0px' });
+      panels.forEach((p) => spy.observe(p));
+    }
+  })();
+
+  // ---- Sales workflow: reveal nodes as they scroll into view ----
+  (() => {
+    const flow = document.getElementById('mswFlow');
+    if (!flow) return;
+    const cards = flow.querySelectorAll('.msw-card');
+    if (!('IntersectionObserver' in window)) return;
+    flow.classList.add('js');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.15 });
+    cards.forEach((c) => io.observe(c));
+  })();
+
+  const navbar = document.getElementById('navbar');
+  let lastY = window.scrollY;
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (y > lastY && y > 140) navbar.classList.add('hide');
+    else navbar.classList.remove('hide');
+    navbar.classList.toggle('scrolled', y > 40);
+    lastY = y;
+  }, {passive:true});
+
+  // Reveal animations are progressive enhancement only — if GSAP/ScrollTrigger
+  // fail to load (blocked CDN, offline, etc.) content still shows normally.
+  if (window.gsap && window.ScrollTrigger) {
+    gsap.registerPlugin(ScrollTrigger);
+
+    gsap.utils.toArray('.reveal').forEach(el => {
+      gsap.fromTo(el,
+        { opacity: 0, y: 40 },
+        {
+          scrollTrigger: {trigger: el, start: 'top 88%'},
+          opacity: 1, y: 0, duration: 0.8, ease: 'power3.out'
+        }
+      );
+    });
+
+    gsap.utils.toArray('.pain-panel').forEach(panel => {
+      gsap.fromTo(panel, { opacity: 0, y: 40 }, {
+        scrollTrigger: { trigger: panel, start: 'top 85%' },
+        opacity: 1, y: 0, duration: 0.8, ease: 'power3.out'
+      });
+    });
+  }
+</script>
+
+</body>
+</html>

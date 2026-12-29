@@ -406,42 +406,92 @@
 </section>
 
 <!-- ================= Customer Results ================= -->
+<section id="results"> ... </section>
+     in index.html with this block. All wording is the exact
+     existing homepage content; only the layout changed. -->
 <section id="results">
   <div class="section-inner">
-    <div class="section-head">
-      <h2>What Our Customers <span class="grad">Get</span></h2>
-      <p>Real, measurable outcomes from teams that run their sales on MountScale.</p>
+    <div class="cg-layout">
+
+      <div class="cg-head">
+        <h2>What Our Customers <span class="grad">Get</span></h2>
+        <p>Real, measurable outcomes from teams that run their sales on MountScale.</p>
+        <ul class="cg-outcomes">
+          <li>Full pipeline visibility</li>
+          <li>Happier customers</li>
+          <li>Faster deal closure</li>
+          <li>More revenue</li>
+        </ul>
+      </div>
+
+      <div class="cg-accordion">
+        <div class="cg-item open">
+          <button class="cg-toggle" type="button" aria-expanded="true" aria-controls="cg-panel-1" id="cg-button-1">
+            <span class="cg-num">01</span>
+            <span class="cg-title">Faster Follow-ups</span>
+            <span class="cg-icon" aria-hidden="true"></span>
+          </button>
+          <div class="cg-panel" id="cg-panel-1" role="region" aria-labelledby="cg-button-1">
+            <div class="cg-panel-inner">
+              <div class="cg-panel-content">
+                <span class="cg-value">3x</span>
+                <p>Every lead is contacted in minutes, not days.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cg-item">
+          <button class="cg-toggle" type="button" aria-expanded="false" aria-controls="cg-panel-2" id="cg-button-2">
+            <span class="cg-num">02</span>
+            <span class="cg-title">More Conversions</span>
+            <span class="cg-icon" aria-hidden="true"></span>
+          </button>
+          <div class="cg-panel" id="cg-panel-2" role="region" aria-labelledby="cg-button-2">
+            <div class="cg-panel-inner">
+              <div class="cg-panel-content">
+                <span class="cg-value">40%</span>
+                <p>Automated nurturing turns more leads into deals.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cg-item">
+          <button class="cg-toggle" type="button" aria-expanded="false" aria-controls="cg-panel-3" id="cg-button-3">
+            <span class="cg-num">03</span>
+            <span class="cg-title">Saved Per Week</span>
+            <span class="cg-icon" aria-hidden="true"></span>
+          </button>
+          <div class="cg-panel" id="cg-panel-3" role="region" aria-labelledby="cg-button-3">
+            <div class="cg-panel-inner">
+              <div class="cg-panel-content">
+                <span class="cg-value">10+ hrs</span>
+                <p>Per sales rep, freed from manual admin work.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cg-item">
+          <button class="cg-toggle" type="button" aria-expanded="false" aria-controls="cg-panel-4" id="cg-button-4">
+            <span class="cg-num">04</span>
+            <span class="cg-title">Missed Leads</span>
+            <span class="cg-icon" aria-hidden="true"></span>
+          </button>
+          <div class="cg-panel" id="cg-panel-4" role="region" aria-labelledby="cg-button-4">
+            <div class="cg-panel-inner">
+              <div class="cg-panel-content">
+                <span class="cg-value">0</span>
+                <p>Nothing slips through. Every lead is captured and tracked.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
     </div>
 
-    <div class="results-grid">
-      <div class="result-card">
-        <div class="rc-value">3x</div>
-        <div class="rc-label">Faster Follow-ups</div>
-        <p>Every lead is contacted in minutes, not days.</p>
-      </div>
-      <div class="result-card">
-        <div class="rc-value">40%</div>
-        <div class="rc-label">More Conversions</div>
-        <p>Automated nurturing turns more leads into deals.</p>
-      </div>
-      <div class="result-card">
-        <div class="rc-value">10+ hrs</div>
-        <div class="rc-label">Saved Per Week</div>
-        <p>Per sales rep, freed from manual admin work.</p>
-      </div>
-      <div class="result-card">
-        <div class="rc-value">0</div>
-        <div class="rc-label">Missed Leads</div>
-        <p>Nothing slips through. Every lead is captured and tracked.</p>
-      </div>
-    </div>
-
-    <div class="results-strip">
-      <span><i></i>Full pipeline visibility</span>
-      <span><i></i>Happier customers</span>
-      <span><i></i>Faster deal closure</span>
-      <span><i></i>More revenue</span>
-    </div>
   </div>
 </section>
 

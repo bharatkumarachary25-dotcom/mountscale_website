@@ -393,3 +393,32 @@ gsap.to('footer .footer-inner > *', {
   opacity: 1, y: 0, duration: 0.8, stagger: 0.1, ease: 'power3.out'
 });
 gsap.set('footer .footer-inner > *', {opacity: 0, y: 24});
+
+/* What Our Customers Get — accordion toggle.
+   Append to indeex.js (or load before </body> on index.html).
+   One row open at a time; clicking the open row closes it.
+   The + button rotates into × via the .open class in CSS. */
+(function () {
+  var items = document.querySelectorAll('#results .cg-item');
+  if (!items.length) return;
+
+  items.forEach(function (item) {
+    var button = item.querySelector('.cg-toggle');
+    if (!button) return;
+
+    button.addEventListener('click', function () {
+      var wasOpen = item.classList.contains('open');
+
+      items.forEach(function (other) {
+        other.classList.remove('open');
+        var otherButton = other.querySelector('.cg-toggle');
+        if (otherButton) otherButton.setAttribute('aria-expanded', 'false');
+      });
+
+      if (!wasOpen) {
+        item.classList.add('open');
+        button.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+})();

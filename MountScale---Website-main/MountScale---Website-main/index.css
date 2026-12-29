@@ -1131,3 +1131,26 @@
 @media (prefers-reduced-motion:reduce){
   .cg-panel,.cg-panel-content,.cg-icon{transition:none;}
 }
+
+/* ===== Ready to Scale Without Limits? — white reference restyle =====
+   Append to index.css. Scoped to #get-started.rts; forces white. */
+#get-started.rts{background:#fff!important;color:#0F172A;padding:clamp(72px,10vw,128px) 24px;text-align:center;overflow:hidden}
+#get-started .rts-inner{max-width:980px;margin:0 auto}
+#get-started .rts-eyebrow{margin:0 0 28px;color:#2563EB;font-size:.78rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase}
+#get-started .rts-title{margin:0;color:#0F172A;font-size:clamp(2.7rem,7.2vw,5.6rem);line-height:1.04;letter-spacing:-.035em;text-transform:uppercase}
+#get-started .rts-title span{display:block}
+#get-started .rts-title-bold{font-weight:800}
+#get-started .rts-title-light{font-weight:300}
+#get-started .rts-sub{margin:38px auto 0;color:#475569;font-size:clamp(1.05rem,2vw,1.35rem);line-height:1.55}
+#get-started .rts-actions{margin-top:38px;display:flex;justify-content:center}
+#get-started .rts-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;width:min(430px,100%);min-height:64px;padding:18px 34px;border-radius:6px;background:#0F172A;color:#fff;font-size:1.02rem;font-weight:700;text-decoration:none;transition:background .35s ease,transform .35s ease,box-shadow .35s ease}
+#get-started .rts-btn:hover,#get-started .rts-btn:focus-visible{background:#2563EB;transform:translateY(-3px);box-shadow:0 18px 38px -16px rgba(37,99,235,.55);outline:none}
+#get-started .rts-sparkle{color:#60A5FA;flex:0 0 auto}
+/* Entrance animation only when JS is present (content stays visible without JS) */
+#get-started.rts-js .rts-eyebrow,#get-started.rts-js .rts-title,#get-started.rts-js .rts-sub,#get-started.rts-js .rts-actions{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.16,.84,.44,1)}
+#get-started.rts-js .rts-title{transition-delay:.08s}
+#get-started.rts-js .rts-sub{transition-delay:.18s}
+#get-started.rts-js .rts-actions{transition-delay:.28s}
+#get-started.rts-js.rts-in .rts-eyebrow,#get-started.rts-js.rts-in .rts-title,#get-started.rts-js.rts-in .rts-sub,#get-started.rts-js.rts-in .rts-actions{opacity:1;transform:none}
+@media(max-width:640px){#get-started.rts{padding:72px 20px}#get-started .rts-title{font-size:clamp(2.45rem,12vw,3.4rem)}#get-started .rts-btn{min-height:60px}}
+@media(prefers-reduced-motion:reduce){#get-started.rts-js .rts-eyebrow,#get-started.rts-js .rts-title,#get-started.rts-js .rts-sub,#get-started.rts-js .rts-actions{opacity:1;transform:none;transition:none}#get-started .rts-btn{transition:none}}

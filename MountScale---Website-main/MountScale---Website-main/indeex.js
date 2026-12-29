@@ -422,3 +422,17 @@ gsap.set('footer .footer-inner > *', {opacity: 0, y: 24});
     });
   });
 })();
+
+/* Ready to Scale — entrance animation. Append to indeex.js. */
+(function () {
+  var section = document.querySelector('#get-started.rts');
+  if (!section) return;
+  section.classList.add('rts-js');
+  if (!('IntersectionObserver' in window)) { section.classList.add('rts-in'); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) { section.classList.add('rts-in'); io.disconnect(); }
+    });
+  }, { threshold: 0.25 });
+  io.observe(section);
+})();
